@@ -1,7 +1,7 @@
 Build prediction models for probability of credit loan defaults prior to and during times of crisis, with each model variying in extent of explanation.
 Objectives include:
 
--We only use what was known at approval (origination file).
+-Only use what was known at approval (origination file).
 
 -Only keep the loans whose outcome was already known within a 24-month window.
 
