@@ -1,7 +1,5 @@
 # Methodology: credit scorecards vs machine learning under the COVID-19 shock
 
-Draft methodology. It adapts the structure of Daniel Siretanu's LendingClub methodology to Fannie Mae mortgage data, borrowing the labelling approach of the akhan11112 `covid_2019.ipynb` notebook.
-
 ## 1. Research question
 
 When a crisis hits, does a machine-learning model (LightGBM) hold up and adapt better than a bank-style Weight of Evidence (WoE) logistic scorecard?
