@@ -142,14 +142,14 @@ A blank in the co-borrower or insurance field usually means none exists. Add a y
 | Model | Features | Bins |
 | --- | --- | --- |
 | Scorecard | Few, stable, each explainable in one sentence | Few, monotonic |
-| LightGBM | Wider set, pruned if unstable across vintages | Many allowed, then tested against fewer |
+| LightGBM | Wider set, dropping any that are inconsistent across years | Many allowed, then tested against fewer |
 | TabNet | Same set as LightGBM, scaled numbers and category codes | None required |
 
 **Deletion log**, one per dataset:
 
 | Dataset | Rule | Rows or features removed | Reason | Models affected |
 | --- | --- | --- | --- | --- |
-| 2019Q1 and Q2 | Drop amortisation type | 1 feature | Constant (all fixed-rate) | All |
+| 2019Q1 and Q2 | Drop amortisation type (Loan repayment) | 1 feature | Constant (all fixed-rate) | All |
 
 There is one target (Section 3), so each dataset has one labelled table.
 
